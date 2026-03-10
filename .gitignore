@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .vercel/
 price_bot.db
+*.egg-info/
